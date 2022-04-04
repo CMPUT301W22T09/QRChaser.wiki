@@ -1,1 +1,0 @@
-[ QRChaserUMLClassDiagram.pdf ]
