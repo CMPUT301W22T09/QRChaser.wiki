@@ -3,7 +3,7 @@
 ### [The Contributors](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/team.txt)
 ### [Product Backlog A](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/Product%20Backlog.docx)
 ### [Product Backlog B](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaserProductBacklog.xlsx)
-### [*UI Mockups](https://github.com/CMPUT301W22T09/QRChaser/wiki/UI-Mockups)
+### [UI Mockups](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/FinalMockUps.pdf)
 ### [Storyboard Sequence](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaser%20Storyboard%20Sequences.png)
 ### [CRC Cards](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaserCRCCards.pdf)
 ### [*UML Class Diagram](https://github.com/CMPUT301W22T09/QRChaser/wiki/UML-Class-Diagram)
