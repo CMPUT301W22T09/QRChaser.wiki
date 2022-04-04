@@ -6,6 +6,6 @@
 ### [UI Mockups](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/FinalMockUps.pdf)
 ### [Storyboard Sequence](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaser%20Storyboard%20Sequences.png)
 ### [CRC Cards](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaserCRCCards.pdf)
-### [*UML Class Diagram](https://github.com/CMPUT301W22T09/QRChaser/wiki/UML-Class-Diagram)
+### [UML Class Diagram](https://github.com/CMPUT301W22T09/QRChaser/blob/main/doc/QRChaserUMLClassDiagram.pdf)
 ### [Javadocs](https://github.com/CMPUT301W22T09/QRChaser/tree/main/doc/javadoc)
 ### [Sprint Plannings & Weekly Reviews](https://docs.google.com/document/d/1hgsvxAinQ5CDA-dPNLczMK6Y9te0sMOAzexQIoWKjVE/edit)
